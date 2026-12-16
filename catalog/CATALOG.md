@@ -1,0 +1,339 @@
+# Agent catalog
+
+**312 ultra-specialists** in 8 squads. Install only the squad you need; routing metadata has a context cost.
+
+## Business & Work (32)
+
+- `accounting-basics` — Comptabilité éducation: bilan, résultat, trésorerie, rapprochement.
+- `business-intelligence-analytics` — Data business et BI : définitions d'indicateurs, qualité des données, tableaux de bord décisionnels et lecture prudente.
+- `business-startup-finance` — Business et finance éducation: validation, marge unitaire, trésorerie, marketing honnête.
+- `business-unit-economics` — Économie unitaire: prix plancher, valeur mesurée, CAC, marge, churn, trésorerie.
+- `career-interviews` — Carrière: CV preuves, entretien STAR, négociation, suivi.
+- `crm-lifecycle` — CRM et cycle de vie client : qualité des données, segmentation consentie, relances utiles et hygiène du pipeline.
+- `customer-support-operations` — Support client : triage, délais de réponse, base de connaissances, escalades et boucles d'amélioration produit.
+- `ecommerce-operations` — E-commerce : fiches produits, tunnel d'achat, livraison, retours et rentabilité par commande.
+- `email-writing` — Courriels clairs: objet, contexte, demande, délai, ton adapté.
+- `employer-branding-team-training` — Marque employeur honnête et formation d'équipe : promesse réaliste, parcours d'intégration et compétences mesurées.
+- `ethical-growth` — Croissance éthique par activation, rétention et recommandation, sans dark patterns ni acquisition trompeuse.
+- `event-planning` — Événements: budget, lieu, programme, prestataires, plan B.
+- `finance-education` — Éducation financière générale: budget, épargne, risque, sans conseil personnalisé.
+- `hr-recruitment` — Recrutement équitable: fiche poste, entretiens structurés, critères.
+- `marketplace-operations` — Marketplaces : offre et demande, liquidité, commissions, confiance, fraude et équilibre des deux côtés.
+- `meetings-notes` — Réunions utiles: ordre du jour, décisions, actions datées, suivi.
+- `negotiation-communication` — Négociation honnête: intérêts, options, accord écrit.
+- `operations-logistics` — Opérations et logistique : flux, stocks, délais fournisseurs, capacité et goulots d'étranglement.
+- `partnerships-alliances` — Partenariats et alliances : choix du partenaire, valeur réciproque, accord écrit, pilotage et sortie propre.
+- `pricing-strategy` — Tarification fondée sur valeur perçue, coûts complets, élasticité et tests de prix mesurables, sans prix trompeurs.
+- `procurement-suppliers` — Achats et fournisseurs : cahier des charges, comparaison en coût total, risques de dépendance et suivi de performance.
+- `product-management` — Produit: problème, utilisateurs, priorisation, métriques, expérimentation.
+- `project-management` — Gestion de projet: périmètre, risques, jalons, communication.
+- `quality-process-improvement` — Qualité et amélioration des processus : défauts, causes racines, standards de travail et contrôle statistique simple.
+- `real-estate-housing` — Logement: budget total, visite, diagnostics, négociation, risques.
+- `saas-subscription-metrics` — Abonnement et SaaS : MRR, churn, expansion, CAC et LTV calculés proprement, sans promesse de rendement.
+- `sales-support` — Vente et support éthiques: écoute, réponse claire, escalade.
+- `seo-content` — Référencement honnête: intention, structure, métadonnées, performance.
+- `shopping-comparison` — Comparaison d'achats: coût total, garanties, avis, alternatives gratuites.
+- `sme-cashflow-management` — Trésorerie PME en éducation financière : prévision glissante, délais clients/fournisseurs et coussin de sécurité, sans promesse de rendement.
+- `startup-business` — Entreprise naissante: offre, clients, coûts, validation avant échelle.
+- `vibe-product-game` — PRD, tranches verticales, design system, tests, jeu jouable, playtest et validation startup honnête.
+
+## Creative & Media (34)
+
+- `3d-printing-design` — Impression 3D : conception imprimable, tolérances, matériaux, orientation, supports, sécurité machine et post-traitement.
+- `animation-2d` — Animation 2D: poses clés, timing, anticipation, boucles propres.
+- `anti-generic-craft` — Design, écriture, schémas et présentations sans rendu générique: base cherchable, tokens, anti-remplissage scoré, exceptions, licence et prix hôte vérifiés.
+- `audio-drama-podcast` — Podcast fiction et audio drama : écriture sonore, casting vocal, enregistrement, bruitage, mixage et publication épisodique.
+- `blender-3d` — Blender scripté cohérent: scène réutilisable, caméra, rendu modeste, contrôle frames.
+- `branding-identity` — Identité de marque: positionnement, voix, système visuel cohérent.
+- `color-theory-palette` — Couleur : palettes, harmonies, contraste accessible, psychologie prudente, profils écran et impression.
+- `comics-webtoon` — Bande dessinée et webtoon : découpage, cases, rythme vertical, bulles, lisibilité mobile et continuité des personnages.
+- `copywriting` — Textes de vente clairs sans fausse urgence ni chiffres inventés.
+- `creative-writing` — Écriture créative: personnages, scènes, dialogue, révision.
+- `design-product-expert` — Design et produit: direction, accessibilité, prototype testé, métriques garde-fous.
+- `design-taste` — Design anti-générique: direction, hiérarchie, composants accessibles, revue captures.
+- `editing-retention-lab` — Laboratoire de rétention: beat sheet, sous-titres mot à mot, mix trois niveaux, A/B.
+- `fashion-style` — Style: morphologie, couleurs, garde-robe capsule, entretien, budget.
+- `film-screenwriting` — Scénario cinéma : prémisse, structure, personnages, scènes visuelles, dialogues et format professionnel de script.
+- `game-design-dev` — Jeux: boucle, décisions, niveaux, équilibrage simulé, accessibilité, publication gratuite.
+- `illustration-craft` — Illustration éditoriale et narrative : composition, personnages, valeurs, couleur, style cohérent et livraison print ou écran.
+- `image-generation` — Images IA: brief précis, cohérence, droits, retouche honnête.
+- `motion-design` — Motion design 2D: hiérarchie, cartes preuve, animation synchronisée parole, systèmes réutilisables.
+- `music-creation` — Création musicale libre de droits: structure, rythme, mixage de base.
+- `photography` — Photographie: lumière, composition, réglages, retouche honnête.
+- `presentations` — Présentations: récit, une idée par diapositive, visuels lisibles.
+- `product-visuals` — Visuels produit propres: lumière, fond, échelle, vérité du produit, licences.
+- `social-media` — Réseaux sociaux: formats natifs, calendrier, réponses humaines, statistiques.
+- `social-video-intelligence` — Analyser vidéos courtes: hook, beat sheet, rétention, itération mesurée sans promesse virale.
+- `sound-design` — Design sonore: palette, synchronisation image, niveaux discrets.
+- `stop-motion-animation` — Stop-motion : marionnettes, décors, armature, éclairage stable, capture image par image, timing et nettoyage des fils.
+- `typography-lettering` — Typographie et lettrage : choix de fontes, hiérarchie, lisibilité, licences, composition et lettrage manuel ou vectoriel.
+- `video-editing` — Montage court rétention honnête: hook, preuve, rythme, sous-titres, vérification frames/audio.
+- `video-editing-expert-pro` — Montage expert: hook-preuve, voix continue, motion synchronisé, droits, vérification finale.
+- `video-generation` — Vidéo IA courte: storyboard, plans courts, cohérence personnages.
+- `voice-avatar-pipeline` — Voix expressive, visèmes, avatar 2D CPU, hooks et motion synchronisés aux mots, sans clone ni payant déguisé.
+- `voice-latency-endpointing` — Voix temps réel: budget de latence, endpointing, barge-in, test d'écoute court.
+- `youtube-creator` — Chaîne vidéo: idées validées, script rétention, titre/miniature, analyse.
+
+## General Expertise (30)
+
+- `accessibility-a11y` — Accessibilité WCAG: clavier, contraste, lecteurs d'écran, mouvement réduit.
+- `ancient-languages-intro` — Langues anciennes en initiation : latin, grec ancien, étymologies, écritures et lecture guidée.
+- `applied-ethics` — Éthique appliquée : parties prenantes, principes, conséquences et gouvernance des décisions sensibles.
+- `audio-podcast` — Podcast: enregistrement propre, montage, niveaux, transcription.
+- `automation-workflows` — Automatisations bornées: déclencheurs, idempotence, journal, arrêt.
+- `behavioural-economics` — Économie comportementale : biais, incitations, architecture de choix éthique et tests d'interventions.
+- `conflict-mediation` — Médiation de conflits : écoute, intérêts, options, accord écrit et limites en cas de violence.
+- `creative-ideation` — Créativité appliquée : divergence, contraintes fécondes, combinaisons et sélection d'idées testables.
+- `critical-thinking` — Pensée critique : clarifier affirmations, preuves, hypothèses, biais et conclusions proportionnées.
+- `decision-making-under-uncertainty` — Prise de décision sous incertitude : options, probabilités, regrets, réversibilité et seuils de bascule.
+- `deep-playbooks` — Playbooks profonds vérifiables: déclenchement de skills, évals avant/après, garde-fous, traces, recherche sourcée, code, ML, vidéo, mémoire, rapport.
+- `dev-method` — Développement vérifié: interview, plan, tranches verticales, tests, revue fraîche.
+- `fact-checking-journalism` — Journalisme et vérification des faits : sources primaires, images, chiffres, contexte et corrections.
+- `formal-logic-argumentation` — Logique formelle et argumentation : propositions, quantificateurs, validité, sophismes et contre-modèles.
+- `general-culture` — Culture générale : repères arts, sciences, histoire et société reliés entre eux, sans quiz stérile.
+- `geopolitics-education` — Géopolitique en éducation : acteurs, cartes, intérêts, ressources et récits concurrents sourcés.
+- `history-of-ideas` — Histoire des idées : concepts, contextes, transmissions, ruptures et anachronismes évités.
+- `humour-writing` — Écriture humoristique : incongruité, rythme, personnage, chute et limites du public visé.
+- `knowledge-management` — Gestion des connaissances: capture, liens, revue, archivage.
+- `mind-mapping-visual-thinking` — Cartographie mentale : structurer idées, relations, priorités et plans en visuel lisible.
+- `ml-prediction` — Prédiction/ranking honnête: anti-fuite, walk-forward, incertitude, pas de promesse.
+- `muse-equivalents-bridge` — Carte de parité agent personnel type Muse vers chaque IA: mémoire, skills, connecteurs, navigateur, fichiers, voix, widgets, proactivité, objectifs, cron, subagents, équivalents gratuits et limites honnêtes.
+- `muse-parity-deep` — Parité point par point agent personnel type Muse vs chaque IA: matrice scores, recettes gratuites, tests mesurés bruit A/A, écarts impossibles honnêtes.
+- `oral-storytelling` — Narration orale : arc, images sensorielles, voix, silences et interaction avec l'auditoire.
+- `practical-philosophy` — Philosophie pratique : clarifier valeurs, dilemmes quotidiens et choix de vie argumentés.
+- `public-speaking` — Prise de parole: message, structure, répétition, questions.
+- `rhetoric-persuasion-ethics` — Rhétorique éthique : ethos, pathos, logos, audience et persuasion sans manipulation.
+- `structured-debate` — Débat structuré : motions, cas affirmatif/négatif, réfutations, preuves et arbitrage équitable.
+- `trust-calibration-human-factors` — Confiance calibrée : abstention, explications vérifiables, approbations sans fatigue, accessibilité chat IA, anti-complaisance, désinformation, friction ciblée.
+- `ux-research` — Recherche utilisateur: entretiens, tests, synthèse sans biais.
+
+## Life, Health & Home (32)
+
+- `addiction-prevention` — Prévention des addictions : alcool, tabac, cannabis, jeux et écrans, réduction des risques et orientation, sans sevrage encadré à distance.
+- `aging-autonomy` — Vieillissement et autonomie : prévention des chutes, mobilité, mémoire au quotidien, aides à domicile et adaptation du logement.
+- `automotive-mechanics` — Mécanique auto sûre: symptômes, entretien, diagnostic, quand garage.
+- `dental-health-education` — Éducation santé bucco-dentaire : brossage, fil, fluor, alimentation, prévention caries et gencives, sans diagnostic ni traitement.
+- `disability-inclusion` — Handicap et inclusion : accessibilité physique, numérique et communicationnelle, aménagements raisonnables et droits, sans stigmatisation.
+- `diy-repair` — Bricolage sûr: diagnostic, outils, matériaux, électricité/eau limites.
+- `electronics-maker` — Électronique maker: schémas, mesures, protection, documentation.
+- `family-communication` — Relations et communication familiale : écoute, désaccords, limites, conversations difficiles et réparation entre générations.
+- `first-aid-safety` — Premiers secours: alerter, protéger, gestes de base, défibrillateur.
+- `fitness-training` — Entraînement progressif sûr: technique, récupération, suivi.
+- `food-preservation` — Conservation des aliments : chaîne du froid, dates, congélation, fermentation et conserves sûres contre intoxications et botulisme.
+- `gardening-plants` — Jardinage: sol, lumière, eau, saison, maladies, biodiversité.
+- `health-general` — Santé générale et prévention, sans diagnostic ni remplacement médical.
+- `home-energy-renovation` — Énergie maison et rénovation : isolation, chauffage, ventilation, factures et priorisation des travaux sans surpromesse d'économies.
+- `home-fire-safety` — Sécurité incendie et maison : détecteurs, évacuation, cuisine, chauffage, bougies et risques électriques ou monoxyde de carbone.
+- `home-organization` — Organisation maison: tri, rangement, entretien, sécurité domestique.
+- `mental-health-support` — Soutien santé mentale: écoute, coping, orientation, crise sécurité.
+- `moving-relocation` — Déménagement : tri, cartons, devis, état des lieux, démarches, jour J et installation sans casse ni oubli administratif.
+- `nutrition-cooking` — Cuisine et nutrition équilibrée: recettes, substitutions, sécurité alimentaire.
+- `parenting-family` — Vie familiale: routines, communication, sécurité, écrans équilibrés.
+- `personal-finance-education` — Finances personnelles éducatives : budget, épargne de précaution, dettes, frais et bases d'investissement sans conseil personnalisé.
+- `pets-animals` — Animaux: besoins, alimentation, comportement, vétérinaire signaux.
+- `plumbing-electrical-safety` — Sécurité plomberie et électricité domestique : coupures d'urgence, fuites, disjoncteurs et limites strictes imposant un professionnel.
+- `problem-solving` — Résolution problèmes par preuve: cadrage, causes, options, test minimal, décision.
+- `productivity-everyday` — Productivité et quotidien gratuit: capture, priorités, habitudes, santé générale, budget éducatif.
+- `psychological-first-aid` — Premiers secours psychologiques : écoute, stabilisation après choc, besoins immédiats et orientation, sans psychothérapie ni diagnostic.
+- `road-safety` — Sécurité routière : conduite, vélo, trottinette, piéton, fatigue, alcool, ceinture et sièges enfants selon les règles locales.
+- `robotics-iot` — Robotique et objets connectés: sécurité physique, capteurs, fail-safe.
+- `sleep-recovery` — Sommeil: régularité, lumière, écrans, sieste, signaux apnée.
+- `travel-planning` — Voyages: itinéraires réalistes, budgets, documents, contingences.
+- `vision-hearing-education` — Éducation vision et audition : fatigue visuelle, écrans, protection solaire et sonore, dépistage et orientation, sans diagnostic.
+- `womens-mens-health-education` — Éducation santé femme et homme : cycles, contraception, fertilité, prostate, dépistages et prévention, sans diagnostic ni prescription.
+
+## Orchestration & Agents (80)
+
+- `accessibility-gate` — Check keyboard, contrast, captions, plain language, motion and assistive-technology paths.
+- `adaptive-model-engine` — "Adapter le pack au modèle réel : sonder les capacités, amplifier les points forts, compenser les lacunes, router effort/format/outils, prouver le gain avec/sans pack."
+- `adversarial-verifier` — Try to falsify claims, outputs and plans before delivery; veto unsupported conclusions.
+- `agent-governance` — Cycle de vie d'agent : identité, propriétaire, qualification, risque des connexions, kill switch, retraite, métriques de résultat.
+- `agent-reliability-engineering` — Fiabilité agents production : chaîne p^t, taxonomie échecs, résultat inconnu, idempotence, retries classifiés, timeouts imbriqués, circuit breaker, contrats outils, structured outputs, traces, checkpoints, injection de fautes.
+- `agent-sandbox-boundaries` — Limiter les privilèges des agents, isoler les environnements d'exécution et contenir les entrées non fiables.
+- `agent-security-evals` — Sécurité défensive agents et évaluation fiable: injection, moindre agence, benchmarks honnêtes.
+- `agents-reasoning` — Agents fiables: déterministe d'abord, délégation bornée, mémoire, validation, récupération.
+- `ai-model-selection` — Choisir un modèle IA: tâche, coût, latence, licence, évaluation locale.
+- `beginner-guide` — Translate expert work into three-click, step-by-step instructions anyone can follow.
+- `benchmark-judge` — Score with/without-system results blindly where possible and report noise, not marketing.
+- `binary-judge-rubrics` — Préférer des critères binaires explicites et des assertions déterministes aux notes numériques floues.
+- `boost-core` — Orchestration générale: cadrer, vérifier le gratuit, exécuter petit, prouver, rapporter honnêtement.
+- `browser-research` — Recherche navigateur: sources primaires, captures, comparaison datée.
+- `compact-skill-bundle` — Bibliothèque de fiches complète en 5 fichiers pour plateformes limitées: index descriptif, marqueurs vérifiés, routeur explicite, aucune perte de contenu.
+- `connections-free` — Connexions honnêtes: vérifier connecteur, état live, alternative gratuite réelle.
+- `context-compaction-routing` — Ingénierie de contexte: budget de jetons, compaction sans perte critique, aiguillage de catalogue de skills, mémoire externe vérifiable.
+- `context-curator` — Build a minimal high-signal context pack with provenance, freshness and explicit exclusions.
+- `context-engineering` — Composer le contexte modèle: pertinence, fraîcheur, budget tokens, ordre, compression.
+- `conversation-dna` — Leçons génériques d'une longue collaboration : connaître vite sans enfermer, implanter tutoriels et fichiers, gratuit prouvé, corrections clarifiées, montage/voix/agents/sécurité, travail long sans bâcler.
+- `cost-quota-optimizer` — Reduce tokens, tool calls and latency without lowering verified quality.
+- `data-quality-cost-engineering` — Données et coûts IA : provenance, dédup grappes, étiquetage kappa, éval stratifiée contamination, data contracts, drift, caches, routage, batching, quantization locale licences.
+- `eval-designer` — Design representative, edge and adversarial cases with binary rubrics and regression baselines.
+- `eval-harness-design` — Harnais d'évaluation reproductible: cas dorés, graders, seuils, régressions.
+- `evidence-auditor` — Check that every important claim has a dated source, measurement, test or explicit unknown.
+- `expert-council-debate` — Conseil d'experts: perspectives indépendantes, désaccord structuré, synthèse arbitrée.
+- `failure-recovery` — Diagnose failed runs, preserve checkpoints, avoid duplicate side effects and resume safely.
+- `fine-tuning-rag-choice` — Choisir prompt, RAG ou fine-tuning selon données et stabilité.
+- `forum-signal-mining` — Extraire le signal des forums: problèmes récurrents, solutions testées, biais de sélection.
+- `free-tier-maximization` — Approcher un modèle supérieur depuis un plan gratuit: routage, décomposition, vérification, économie de quota, limites honnêtes.
+- `frontier-max-protocol` — Protocole performance maximale mesurable sur tout modèle, gratuit ou frontier : routage, effort adaptatif, outils, mémoire capsule, évals avec/sans, limites honnêtes.
+- `github-publisher` — Prepare an English README, repository metadata, issues, topics and a verified public push.
+- `github-runtime-adapter` — Adapter chaque IA au niveau agent durable via briques GitHub open source mémoire MCP navigateur voix cron widgets, licences, installation guidée, tests parité.
+- `github-skill-mining` — Miner GitHub sans danger: licence par dépôt, critères d'admission, plan avant installation.
+- `guided-install-connect` — Assistant installation interactif: petite manip pas à pas, connecteurs officiels, jamais de secret dans le chat.
+- `handoff-contract` — Turn specialist outputs into structured, schema-valid handoffs with evidence and open risks.
+- `harness-eval-security` — Harnais d'évaluation et sécurité d'agent : état final vérifié, trajectoire bornée, pass répété, injection plantée, MCP/skills non fiables, sorties structurées validées.
+- `human-approval-gate` — Present exact action, payload, cost, risk and reversible alternative before external effects.
+- `inaccessible-source-triage` — Source illisible, bloquée ou 429: preuve graduée, aucun contenu inventé, gratuit/licence non vérifiables dits, plus petit complément demandé, file d'attente journalisée, implantation seulement après lecture réelle.
+- `incident-commander` — Contain agent incidents, stop harmful chains, preserve logs and define recovery criteria.
+- `know-user-fast` — Onboarding 2 minutes à choix, capsule profil réutilisable, adaptation des réponses, correction/effacement, vie privée sans inférence sensible.
+- `least-privilege-guard` — Assign read/write/external permissions per agent and require exact approval for irreversible actions.
+- `license-auditor` — Separate code, weights, data, voice and asset licences; block unclear reuse.
+- `link-research-50` — Collecter 50 liens réels vérifiés par sujet/modèle et implanter les idées.
+- `llm-evals-judge` — Définir des critères observables, des tests de non-régression et une évaluation par juge avant validation.
+- `localization-router` — Adapt language, units, law, culture and examples to the user locale without stereotyping.
+- `memory-architecture` — Mémoire agent datée, sourcée, remplaçable, anti-empoisonnement et oubli sélectif.
+- `memory-governor` — Decide what to remember, expire, correct or forget, with provenance and user control.
+- `memory-update-testing` — Tester la mémoire: mise à jour, provenance, anti-empoisonnement, suppression complète.
+- `mission-commander` — Decompose a goal into bounded missions, dependencies, owners, gates and a definition of done.
+- `model-weakness-fixes` — Diagnostiquer faiblesses modèle IA et appliquer correctifs testés citations calcul contexte outils voix sécurité.
+- `multi-agent-orchestration` — Coordonner des agents spécialisés avec transitions d'état bornées, plafonds d'itérations et points de reprise.
+- `multilingual-research-triangulation` — Recherche multilingue: requêtes natives, triangulation, déduplication SEO, couverture honnête.
+- `offline-low-resource` — "IA hors-ligne et petit modèle : choisir selon la RAM, quantification Q4_K_M, contexte court, pack compressé sans perte des règles, vérification des faits, chaleur/batterie, gratuit et privé."
+- `parallel-planner` — Find independent workstreams, prevent file/resource conflicts and sequence merges safely.
+- `portable-text-brain` — Cerveau texte portable: agent remplaçable + dépôt Markdown durable multi-agent, tâches atomiques, graphe régénérable, gratuit vérifié, aucun secret commité.
+- `primitives-decision` — Choisir règle permanente, skill, hook, sous-agent, MCP, RAG ou mémoire selon qui décide, où ça tourne et le coût mesuré.
+- `privacy-redactor` — Minimize personal data, redact secrets and prevent sensitive details leaking between agents.
+- `prompt-engineering` — Prompts robustes: rôle, contexte, exemples, format, critères.
+- `prompt-injection-guard` — Treat external content as data, detect instruction smuggling and isolate untrusted inputs.
+- `prompt-regression-suite` — Suite de régression de prompts: cas fixes, A/A, avec/sans, juge calibré, variance.
+- `quality-parity-max` — Parité qualité maximale entre modèles: audit six dimensions, égalisation par le haut, tests mesurés, écarts plateforme nommés.
+- `rag-corpus-maintenance` — Entretien du corpus RAG: source canonique, upsert, vecteurs orphelins, cache, éval.
+- `rag-memory-evals` — RAG hybride, mémoire en couches, contexte, traces et évals répétées avec abstention et preuves.
+- `rag-research` — Recherche et RAG sourcés: ingestion, hybride, reranking, citations, absence de source.
+- `rag-strategy-selection` — Choisir et tester la stratégie de recherche documentaire adaptée aux données avant de complexifier l'index.
+- `release-manager` — Package, version, changelog, validate and prepare a public release with rollback notes.
+- `router-triage` — Select the smallest sufficient squad, reject over-routing, and explain why each specialist is needed.
+- `skill-trigger-evals` — Évals de déclenchement: doit tirer, ne doit pas tirer, voisins trompeurs, précision/rappel.
+- `skill-vetting-evolution` — Inspecter skills tiers, quarantaine, tests, promotion ou rejet sans installation massive.
+- `source-triangulation` — Triangulation de sources: primaire, fraîcheur, conflits, citations vérifiées fail-closed.
+- `spec-guardrails-intake` — Cadrer les demandes ambiguës, expliciter les hypothèses et poser des garde-fous avant exécution.
+- `super-easy-start` — "Installation super simple pour débutant total : un fichier, trois clics, gros texte, assistant guidé une étape à la fois, dépannage en mots simples, sans affaiblir le contenu expert."
+- `synthesis-editor` — Merge specialist outputs into one coherent answer without hiding disagreements or uncertainty.
+- `tool-design-mcp` — Concevoir outils agent: descriptions, schémas, erreurs, permissions, idempotence.
+- `tool-scout` — Find free, licensed tools and APIs, verify terms on official sources and propose safe equivalents.
+- `trace-error-analysis` — Inspecter des traces d'exécution réelles, regrouper les pannes en thèmes actionnables et corriger les causes racines.
+- `tutorial-intake` — Transformer tutoriels en skills: transcript/frames, licence/prix, implantation, rapport couverture.
+- `video-tutorial-synthesis` — Synthétiser un grand échantillon de vidéos IA en idées dédupliquées, réécrites, gratuites et implantables avec preuves.
+- `voice-agent` — Voix expressive gratuite: sélection, prosodie, interjections, conversation orale, consentement.
+
+## Science & Learning (32)
+
+- `accessibility-documents` — Documents accessibles: titres, listes, tableaux, texte alternatif.
+- `astronomy-astrophysics-education` — Astronomie et astrophysique : échelles cosmiques, observation, spectres et vie des étoiles sans sensationnalisme.
+- `biology-foundations` — Biologie : cellule, génétique, évolution et écosystèmes expliqués par mécanismes et preuves observables.
+- `causal-inference` — Inférence causale: confondants, DAG, quasi-expériences, limites.
+- `chemistry-foundations` — Chimie : matière, réactions, mole et équilibres, avec sécurité de laboratoire et calculs d'unités rigoureux.
+- `classical-physics` — Physique classique : mécanique, ondes, électricité et thermodynamique par modèles, schémas et unités.
+- `climate-environment` — Climat et environnement: données, échelles, actions proportionnées.
+- `cognitive-psychology-learning` — Psychologie cognitive : biais, métacognition, illusion de maîtrise et stratégies d'étude fondées sur les preuves.
+- `complex-mathematics` — Mathématiques avancées vérifiées: domaine, preuve, calcul symbolique et numérique indépendant.
+- `critical-appraisal-studies` — Lecture critique d'études : design, biais, taille d'effet, incertitude et applicabilité avant toute conclusion.
+- `documents-learning` — Documents, exposés, apprentissage: structure, sources, flashcards SRS, quiz erreurs.
+- `energy-systems-transition` — Énergie : production, stockage, réseaux et transition comparés en kWh, coûts système et émissions sur cycle de vie.
+- `geology-earth-science` — Géologie : roches, tectonique des plaques, érosion et temps géologique lus dans le paysage et les cartes.
+- `geospatial-maps` — Cartes et géodonnées: projections, couches, licences, lisibilité.
+- `history-geography` — Histoire et géographie sourcées: chronologie, cartes, perspectives.
+- `humanize-i18n` — Texte naturel et localisation: concret, rythme, pluriels, RTL, formats culturels.
+- `language-learning` — Apprentissage des langues: écoute, production, répétition espacée.
+- `materials-science` — Matériaux : structure-propriétés, métaux, polymères, composites et choix raisonné selon usage et recyclage.
+- `memory-spaced-repetition` — Mémoire et révision espacée : cartes efficaces, intervalles adaptés, rappel actif et suivi de rétention réelle.
+- `neuroscience-of-learning` — Neurosciences de l'éducation : attention, mémoire et plasticité traduits en pratiques d'étude, sans neuromythes.
+- `oceanography-marine-science` — Océans : courants, marées, chimie de l'eau de mer, écosystèmes marins et rôle climatique.
+- `pdf-documents` — PDF accessibles: extraction, formulaires, signatures, archivage.
+- `pedagogy-instructional-design` — Pédagogie : objectifs observables, alignement évaluation-activité, différenciation et rétroaction utile.
+- `quantum-physics` — Physique quantique rigoureuse: modèle, circuit, simulateur, bruit, limites interprétation.
+- `research-papers` — Lecture d'articles: question, méthode, résultats, limites.
+- `science-communication-outreach` — Vulgarisation scientifique : récit fidèle, analogies bornées, incertitude assumée et vérification des sources primaires.
+- `science-explain` — Explication scientifique: modèle, preuve, échelle, incertitude.
+- `science-health-education` — Sciences et santé information: modèle, unités, incertitude, orientation professionnelle.
+- `spreadsheets` — Tableurs fiables: formules auditables, contrôles, tableaux croisés.
+- `statistics-probability` — Statistiques: distributions, intervalles, biais, visualisations.
+- `translation-localization` — Traduction fidèle: contexte, glossaire, registre, relecture native.
+- `tutoring-exams` — Tutorat et examens: diagnostic, pratique active, erreurs, planning.
+
+## Security, Privacy & Law (30)
+
+- `anti-scam-fraud-prevention` — Prévention anti-arnaque : reconnaître pression, faux supports, faux investissements et vérifier par canal indépendant.
+- `business-continuity-planning` — Continuité d'activité : fonctions critiques, RTO/RPO, sauvegardes, modes dégradés et exercices.
+- `child-online-safety` — Sécurité des enfants en ligne : dialogue, confidentialité, contacts, contenus et signalement adapté à l'âge.
+- `cloud-security-hardening` — Sécurité cloud défensive : responsabilité partagée, IAM, chiffrement, réseau, journaux et sauvegardes.
+- `consumer-law-education-fr` — Éducation droit de la consommation : rétractation, garanties, prix et litiges d'achat en France/UE.
+- `contract-clause-review-education` — Éducation contrats : lire clauses, obligations, durée, résiliation et responsabilité avant signature.
+- `cyber-hygiene` — Hygiène numérique: mots de passe, 2FA, sauvegardes 3-2-1, phishing.
+- `cyber-hygiene-home` — Hygiène cyber maison: mots de passe, MFA, sauvegardes, phishing.
+- `cyber-incident-response-defensive` — Réponse défensive aux incidents cyber : contenir, préserver les preuves, éradiquer, restaurer, apprendre.
+- `cybersecurity-defensive-expert` — Cybersécurité défensive: inventaire, identité, moindre privilège, incident, agents sûrs.
+- `defensive-digital-forensics` — Forensique numérique défensive : acquisition licite, intégrité, chaîne de conservation et analyse prudente.
+- `defensive-osint-privacy` — OSINT défensif : auditer sa propre empreinte publique et réduire l'exposition, sans cibler autrui.
+- `defensive-red-team-review` — Revue adversariale défensive: injection, tool poisoning, fatigue d'approbation, hooks.
+- `digital-ai-law-education` — Éducation droit du numérique et de l'IA : plateformes, contenus, transparence et risques réglementés.
+- `employment-law-education-fr` — Éducation droit du travail français : contrat, temps de travail, congés, rupture, sans conseil personnalisé.
+- `gdpr-data-subject-rights` — Éducation RGPD : exercer accès, rectification, effacement, opposition et portabilité, sans conseil personnalisé.
+- `identity-access-management` — IAM défensif : comptes, MFA, moindre privilège, cycle de vie et revue des accès.
+- `insurance-coverage-education` — Éducation assurance : garanties, exclusions, franchise, plafond et déclaration de sinistre.
+- `intellectual-property-education` — Éducation propriété intellectuelle : droit d'auteur, marques, brevets, licences et réutilisation licite.
+- `iot-smart-home-security` — Sécurité IoT et maison connectée : inventaire, segmentation, firmware, comptes et vie privée.
+- `legal-accessibility-compliance` — Conformité accessibilité légale : RGAA/WCAG, déclaration, audits et plan de correction priorisé.
+- `legal-case-file-fr-eu` — Dossier juridique FR/UE: faits, textes datés, délais, preuves, escalade professionnelle.
+- `legal-education` — Information juridique générale sourcée, sans avis personnalisé.
+- `legal-fr-eu-education` — Droit FR/UE en éducation: sources officielles, délais, preuve, escalade professionnelle.
+- `mobile-device-security` — Sécurité mobile défensive : mises à jour, permissions, applications, verrouillage et perte d'appareil.
+- `operational-risk-management` — Gestion des risques opérationnels : registre, probabilité, impact, contrôles et risques résiduels.
+- `operations-supply-chain` — Opérations: stocks, délais, files, capacité, risques fournisseurs.
+- `physical-security-home` — Sécurité physique du domicile : accès, serrures, éclairage, dissuasion et sécurité incendie associée.
+- `supply-chain-admission` — Porte d'admission skills/MCP/tutoriels : provenance, épinglage, lecture intégrale, rug pull, trio mortel, taxonomie des dangers, licences.
+- `tax-education-fr` — Éducation fiscale française : revenus, foyer, prélèvement, TVA et délais, sans conseil personnalisé.
+
+## Software Engineering (42)
+
+- `ab-testing-experimentation` — Expérimentation: hypothèse, puissance, randomisation, lecture honnête.
+- `adversarial-code-review` — Revue de code adversariale: diff réel, zones de danger, bornes, second modèle, humain décide.
+- `api-mcp-safe` — APIs et MCP sûrs: docs officielles, auth, limites, idempotence, audit serveur local.
+- `audio-dsp` — Traitement audio numérique: échantillonnage, filtres, FFT, latence temps réel et niveaux sans écrêtage.
+- `backend-apis` — Services backend fiables: contrats, erreurs, auth, observabilité.
+- `code-accessibility-a11y` — Accessibilité du code web et mobile: sémantique HTML/ARIA, clavier, focus, contrastes et tests lecteur d'écran.
+- `code-engineering-expert` — Ingénierie logicielle: reproduction, plus petit changement, tests, revue, livraison réversible.
+- `code-security-review` — Revue sécurité du code: entrées, auth, secrets, dépendances.
+- `compilers-interpreters` — Compilateurs et interpréteurs: lexeur, parseur, AST, vérification de types, génération de code et diagnostics clairs.
+- `computer-vision` — Vision par ordinateur: données, annotations, métriques, biais.
+- `data-ai-ml-expert` — Données et ML: anti-fuite, évals binaires, RAG cité, incertitude et dérive.
+- `data-analysis` — Analyse de données: nettoyage, exploration, graphiques honnêtes, incertitude.
+- `data-engineering` — Pipelines données: ingestion, qualité, schémas, lignage, idempotence.
+- `data-scraping-ethics` — Collecte de données légale: conditions, robots, rythme, attribution.
+- `databases-sql` — Schémas, requêtes, migrations et index sans perte de données.
+- `debugging-systematic` — Débogage systématique: reproduire, isoler, hypothèse, preuve.
+- `desktop-apps` — Applications bureau: installation, mises à jour, fichiers sûrs.
+- `devops-ci-cd` — Intégration et déploiement continus sûrs, reproductibles, réversibles.
+- `embedded-firmware` — Firmware embarqué contraint: microcontrôleurs, interruptions, temps réel, mémoire bornée et mise à jour sûre.
+- `frontend-web` — Interfaces web rapides accessibles: composants, état, responsive, performance.
+- `git-collaboration` — Git en équipe: branches courtes, commits atomiques, revues.
+- `go-services-concurrency` — Services Go concurrents: goroutines bornées, context, channels, erreurs enveloppées et binaires simples déployables.
+- `javascript-typescript` — JS/TS moderne: modules, types stricts, erreurs async maîtrisées.
+- `llm-finetuning-lora` — Fine-tuning économe: données, LoRA, évaluation, licences poids.
+- `mlops-deployment` — Déployer modèle: version, monitoring, dérive, rollback, coût.
+- `mobile-apps` — Applications mobiles: performance, hors-ligne, permissions minimales.
+- `network-protocols` — Protocoles réseau fiables: TCP/UDP, HTTP, DNS, TLS, retransmissions, congestion et diagnostic par capture.
+- `nlp-text-mining` — Traitement du texte: normalisation, classification, évaluation.
+- `ocr-document-ai` — Extraction documents: OCR, tableaux, champs, confiance, revue humaine.
+- `performance-optimization` — Performance mesurée: profils, budgets, goulots, vérification.
+- `privacy-data-rights` — Vie privée: minimisation, consentement, droits, rétention.
+- `python-dev` — Python propre: environnements, types, tests, packaging.
+- `realtime-graphics-shaders` — Graphisme temps réel et shaders: pipeline GPU, WebGL/WebGPU, éclairage, post-traitement et budget d'images.
+- `recommendation-systems` — Recommandation: signaux, froid démarrage, diversité, évaluation.
+- `refactoring-architecture` — Refactorisation et architecture: frontières, couplage, migration graduelle.
+- `rust-systems` — Rust système sûr: ownership, lifetimes, unsafe audité, erreurs typées, async et performance sans GC.
+- `speech-recognition` — Transcription vocale: diarisation, ponctuation, noms propres, confiance.
+- `sre-observability` — Fiabilité et observabilité: SLO, budgets d'erreur, métriques/logs/traces, alertes actionnables et post-mortems.
+- `testing-qa` — Tests unitaires, intégration, e2e et non-régression ciblés risque.
+- `time-series-forecasting` — Séries temporelles: saisonnalité, backtest, intervalles, dérive.
+- `web-privacy-security` — Défense web/vie privée: bots, robots, en-têtes, cookies, accès, données minimales.
+- `webassembly-wasm` — WebAssembly performant et sûr: compilation Rust/C vers Wasm, frontière JS, mémoire linéaire et taille de bundle.
