@@ -2,6 +2,15 @@
 
 **One task. The right micro-specialists. Verified work.**
 
+![Agent Army: 312 micro-specialists in 8 squads, routed and verified](assets/hero.svg)
+
+**Problem:** one generic prompt for every job — shallow code, shallow law,
+shallow video, no verification.
+**Result:** a router picks the smallest sufficient team of micro-specialists,
+then the work is adversarially verified before synthesis.
+**Try it:** `python3 tools/agent_army.py plan "build a secure video-editing workflow"`
+or copy one squad from `.claude/agents/` into your project.
+
 312 ultra-specialist agents in 8 complementary squads for Claude and other AIs — each agent owns one micro-domain, with a bounded mission, workflow, output contract, quality gate, pitfalls and escalation rule. A router picks the smallest sufficient team; an orchestrator frames, executes, verifies, approves and synthesizes.
 
 ## Squads
