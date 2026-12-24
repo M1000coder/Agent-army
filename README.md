@@ -41,4 +41,4 @@ Code, security, law education, video/motion/voice, design, business, science, le
 ## Honest limits
 Instruction files do not train a model, add memory/tools/quotas, or guarantee expertise. Installing all 312 agents costs routing context; install squads. Prove the gain with `docs/EVALS.md` (with/without, same model and budget). Verify provider menus, prices and licences on the day of use.
 
-MIT licence. Original definitions; no third-party agent text copied.
+Original definitions; no third-party agent text copied.
